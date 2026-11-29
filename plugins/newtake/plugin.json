@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "newtake",
+  "displayName": "Newtake",
+  "version": "1.1.0",
+  "description": "Create on the Newtake AI visual canvas from Antigravity: generate and edit images, videos and audio, compare models, orchestrate canvas nodes, scripts and timelines, and run specialized director treatment, Blender previs and music-driven ad workflows.",
+  "author": {
+    "name": "Newtake",
+    "url": "https://www.newtake.ai"
+  },
+  "logo": "./assets/newtake-icon.svg",
+  "homepage": "https://www.newtake.ai",
+  "repository": "https://github.com/newtake-ai/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "newtake",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "ai-canvas",
+    "storyboard",
+    "director-treatment",
+    "blender",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Show me my Newtake projects and canvases, then generate an image or video with the best available model",
+    "Turn my Newtake canvas work into a 16:9 paginated director treatment",
+    "Turn my script and scene references into Newtake images, Blender previs and a Seedance 2.5 live-action video"
+  ]
+}

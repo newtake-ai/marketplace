@@ -1,15 +1,26 @@
-# Newtake for Codex
+# Newtake for Codex & Antigravity
 
 Newtake is an AI visual canvas: start from an idea, a script or a reference image and build the
-result on a canvas you keep editing. This repository is the Codex plugin marketplace that carries
-the official `newtake` plugin, which connects Codex to the Newtake remote MCP server at
-`https://mcp.newtake.ai/mcp`.
+result on a canvas you keep editing. This repository carries the official `newtake` plugin for
+**OpenAI Codex** and **Google Antigravity**, connecting your workspace to the Newtake remote MCP
+server at `https://mcp.newtake.ai/mcp`.
 
 | Install name | Display name | Endpoint | Version |
 | --- | --- | --- | --- |
 | `newtake` | Newtake | `https://mcp.newtake.ai/mcp` | `1.1.0` |
 
-## Install
+## Install in Google Antigravity
+
+Install from the Antigravity Marketplace (`Customizations` → `Marketplace` → search **Newtake**) or directly from a local clone via the Antigravity CLI:
+
+```bash
+git clone https://github.com/newtake-ai/marketplace.git
+agy plugin install ./marketplace/plugins/newtake
+```
+
+When prompted, complete the Newtake OAuth sign-in in your browser.
+
+## Install in OpenAI Codex
 
 This repository is public — no GitHub authorization is needed, only working Git access to GitHub.
 
@@ -21,7 +32,7 @@ codex plugin add newtake@newtake
 Reload plugins or start a new Codex task, then complete the Newtake sign-in on the `newtake` MCP
 connection. You sign in with your own Newtake account.
 
-## Update
+## Update in OpenAI Codex
 
 ```bash
 codex plugin marketplace upgrade newtake
